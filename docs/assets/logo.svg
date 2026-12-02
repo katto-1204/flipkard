@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 112" width="460" height="112" role="img" aria-label="flipkard">
+  <defs>
+    <linearGradient id="lightPill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e9e9ee"/>
+    </linearGradient>
+    <linearGradient id="darkPill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#505050"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <filter id="shadowLight" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="0" flood-color="#cfcfd6"/>
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+    <filter id="shadowDark" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="0" flood-color="#000000"/>
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- flip pill -->
+  <g filter="url(#shadowLight)">
+    <rect x="18" y="10" width="186" height="78" rx="39" fill="url(#lightPill)" stroke="#dcdce2" stroke-width="1"/>
+    <rect x="20" y="12" width="182" height="74" rx="37" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.5"/>
+    <text x="111" y="65" text-anchor="middle" font-family="Manrope, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="52" font-weight="800" letter-spacing="-2.4" fill="#111111">flip</text>
+  </g>
+
+  <!-- kard pill -->
+  <g filter="url(#shadowDark)">
+    <rect x="218" y="10" width="224" height="78" rx="39" fill="url(#darkPill)"/>
+    <rect x="220" y="12" width="220" height="74" rx="37" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5"/>
+    <text x="330" y="65" text-anchor="middle" font-family="Manrope, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="52" font-weight="800" letter-spacing="-2.4" fill="#ffffff">kard</text>
+  </g>
+</svg>

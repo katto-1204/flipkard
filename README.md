@@ -1,37 +1,67 @@
 <div align="center">
 
-# 🃏 FlipKard Studio
+<br />
 
-**Flip any image or video into an interactive 3D card — and export it anywhere.**
+<img src="docs/assets/logo.svg" alt="flipkard" width="280" />
+
+<br />
+
+**Flip any image or video into a 3D card — and export it anywhere.**
 
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Three.js](https://img.shields.io/badge/Three.js-WebGL-000000?style=for-the-badge&logo=threedotjs&logoColor=white)](https://threejs.org/)
-[![WebCodecs](https://img.shields.io/badge/Export-8_Formats-111111?style=for-the-badge)](#export-formats)
+[![Client-Side](https://img.shields.io/badge/100%25_Client--Side-Zero_Backend-1fb774?style=for-the-badge)](#)
 
-*100% client-side 3D card studio with tactile mono/blue/orange themes, real-time Three.js lighting, custom cubic-bezier motion, and frame-accurate video, GIF, APNG, PNG, ZIP, and standalone HTML exports.*
+<br />
+
+<img src="docs/assets/hero-banner.jpg" alt="FlipKard Studio 3D Stage" width="100%" />
 
 </div>
 
 ---
 
-## ✨ Highlights
+## ✨ 5 Real-Time 3D Finishes
 
-| Area | What’s Included |
+<div align="center">
+  <img src="docs/assets/finishes-showcase.jpg" alt="Original, Matte, Glossy, Metal, and Holo Finishes" width="100%" />
+  <p><sub><b>Original</b> (soft satin) &nbsp;·&nbsp; <b>Matte</b> (flat paper) &nbsp;·&nbsp; <b>Glossy</b> (mirror clearcoat) &nbsp;·&nbsp; <b>Metal</b> (foil shine) &nbsp;·&nbsp; <b>Holo</b> (rainbow prismatic)</sub></p>
+</div>
+
+| Studio Feature | Details |
 | :--- | :--- |
-| **🖼️ Media Input** | Drag-and-drop, click, or paste (`Ctrl/Cmd+V`) images or videos onto Front & Back faces. Supports transparent PNG/WebP cutouts with layered 3D edges. |
-| **🎨 Finishes & Tuning** | `Original`, `Matte`, `Glossy`, `Metal`, and rainbow `Holo` materials with live **Roundness**, **Thickness**, **Shine**, and **Edge color** controls. |
-| **🎬 Combinable Motion** | Layer `Horizontal flip`, `Vertical flip`, `Diagonal flip`, `Gentle float`, and `Pendulum swing` across `Single`, `Duo`, `Overlap`, and `Fan` layouts. |
-| **📈 Easing & Curve Editor** | 9 built-in easings + interactive SVG **Custom Cubic-Bezier** editor with draggable handles, duration/rotation cycling, loop, and reverse. |
-| **💡 Interactive 3D Stage** | Drag to orbit with inertia, scroll/pinch to zoom, hover tilt & mobile gyro tilt, draggable glowing light source, ground shadow, floor reflection, camera presets (`Front`, `3/4`, `Top`), and FOV slider. |
-| **💾 Presets & Themes** | 6 built-in presets, unlimited custom **My presets** saved to `localStorage`, and 3 tactile UI themes (`Mono`, `Blue`, `Orange`). |
+| **🖼️ Drag, Drop & Paste Media** | Drop or paste (`Ctrl/Cmd+V`) images or videos onto Front & Back faces. Transparent PNG/WebP cutouts automatically get layered 3D edges. |
+| **🎬 Combinable Motion** | Stack `Horizontal flip`, `Vertical flip`, `Diagonal flip`, `Gentle float`, and `Pendulum swing` across `Single`, `Duo`, `Overlap`, and `Fan` layouts. |
+| **📈 Custom Bezier Curve** | 9 built-in easings + interactive SVG cubic-bezier handle editor, duration/rotation cycling, loop, and reverse. |
+| **💡 Interactive 3D Stage** | Orbit with inertia, scroll/pinch zoom, hover & mobile gyro tilt, draggable glowing light dot, ground shadow, reflection, camera presets, and FOV slider. |
+| **💾 Local Presets** | 6 built-in presets + unlimited custom **My presets** persisted automatically in `localStorage`. |
 
 ---
 
-## 🏗️ Architecture
+## 🎨 Tactile 3D Themes
 
-FlipKard Studio keeps **60fps WebGL rendering** completely decoupled from React state so the UI stays crisp without triggering frame-by-frame React re-renders.
+<div align="center">
+  <img src="docs/assets/themes-strip.svg" alt="FlipKard Mono, Blue, and Orange Themes" width="100%" />
+</div>
+
+---
+
+## 📦 8 Export Formats — Zero Server Required
+
+<div align="center">
+  <img src="docs/assets/formats-grid.svg" alt="FlipKard Export Formats: MP4, MOV, WebM, APNG, GIF, ZIP, PNG, HTML" width="100%" />
+</div>
+
+- **WebCodecs (`MP4` / `MOV` / `WebM`)** renders frame-by-frame via `mediabunny` for butter-smooth exports regardless of hardware speed.
+- **Built-in Encoders (`APNG` / `GIF`)** run natively in TypeScript with transparency support.
+- **Standalone `HTML`** bundles your card into a single self-contained file or copyable `<iframe>` snippet.
+
+---
+
+## 🏗️ Clean Modular Architecture
+
+**60fps WebGL rendering** runs inside an imperative Three.js engine completely decoupled from React state — zero unnecessary re-renders, zero spaghetti.
 
 ```mermaid
 flowchart LR
@@ -66,15 +96,14 @@ flowchart LR
     State <--> LS
     State -- "diffed settings" --> CE
     CE --> CG & TX & EZ
-    CE -- "direct DOM scrubber sync" --> SV
+    CE -- "direct scrubber sync" --> SV
     SV -- "Export" --> EM
     EM --> CE
     EM --> MB & GA & JZ
 ```
 
----
-
-## 📁 Project Structure
+<details>
+<summary><b>📁 View full folder structure</b></summary>
 
 ```text
 src/
@@ -115,20 +144,7 @@ src/
     └── studio.css                   # Tactile 3D Mono/Blue/Orange styling & responsive breakpoints
 ```
 
----
-
-## 📦 Export Formats
-
-| Format | Transparency | Method | Notes |
-| :--- | :---: | :--- | :--- |
-| **MP4** | ❌ | Frame-by-frame (WebCodecs H.264) | Smooth on any machine; plays everywhere |
-| **MOV** | ❌ | Frame-by-frame (WebCodecs H.264) | Ready for Final Cut, Premiere, and iOS |
-| **WebM** | ✅ | Frame-by-frame (VP9) / MediaRecorder fallback | Transparent video for Chrome & Edge |
-| **APNG** | ✅ | Built-in encoder | Full 24-bit + alpha animated PNG |
-| **GIF** | ✅ | Built-in LZW encoder | 256 colors, capped at 720 px |
-| **ZIP** | ✅ | JSZip (`STORE`) | Numbered transparent PNG frame sequence |
-| **PNG** | ✅ | Single high-res still | Minimum 1080 px transparent snapshot |
-| **HTML** | ✅ | Self-contained page | Downloadable file or copyable `<iframe>` snippet |
+</details>
 
 ---
 
@@ -145,25 +161,16 @@ src/
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Quick Start
 
 ```bash
-# 1. Install dependencies
 npm install
-
-# 2. Start the dev server
 npm run dev
-
-# 3. Typecheck and build for production
-npm run build
-
-# 4. Preview the production build locally
-npm run preview
 ```
 
----
+Build for production:
 
-## 🌐 Browser Notes
-
-- **WebGL** is required for the 3D stage.
-- **MP4 / MOV / fast WebM** exports use the browser’s native **WebCodecs API** (Chrome, Edge, or Safari 16.4+). On browsers without WebCodecs, `APNG`, `GIF`, `ZIP`, `PNG`, `HTML`, and real-time `WebM` remain available.
+```bash
+npm run build
+npm run preview
+```

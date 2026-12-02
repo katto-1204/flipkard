@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 180" width="900" height="180" role="img" aria-label="FlipKard Studio Themes: Mono, Blue, Orange">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f3f6"/>
+      <stop offset="100%" stop-color="#e5e5ec"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f4f4f7"/>
+    </linearGradient>
+    <linearGradient id="monoKey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#505050"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="blueKey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4d7cff"/>
+      <stop offset="100%" stop-color="#1536c4"/>
+    </linearGradient>
+    <linearGradient id="orangeKey" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffa05a"/>
+      <stop offset="100%" stop-color="#e0510a"/>
+    </linearGradient>
+    <radialGradient id="monoOrb" cx="35%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#9a9a9a"/>
+      <stop offset="55%" stop-color="#333333"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <radialGradient id="blueOrb" cx="35%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#a9c8ff"/>
+      <stop offset="55%" stop-color="#2d5be0"/>
+      <stop offset="100%" stop-color="#0a1f8f"/>
+    </radialGradient>
+    <radialGradient id="orangeOrb" cx="35%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#ffd9b0"/>
+      <stop offset="55%" stop-color="#f5812f"/>
+      <stop offset="100%" stop-color="#a63a00"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="180" rx="22" fill="url(#bg)"/>
+
+  <!-- Mono Theme -->
+  <g transform="translate(24,22)" filter="url(#cardShadow)">
+    <rect width="268" height="136" rx="18" fill="url(#card)" stroke="#dcdce2"/>
+    <text x="20" y="34" font-family="Manrope, system-ui, sans-serif" font-size="14" font-weight="800" fill="#111">Mono Theme</text>
+    <rect x="20" y="50" width="94" height="32" rx="16" fill="url(#monoKey)"/>
+    <text x="67" y="71" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="12" font-weight="700" fill="#fff">Active</text>
+    <rect x="124" y="50" width="90" height="32" rx="16" fill="#f0f0f4" stroke="#d0d0d8"/>
+    <text x="169" y="71" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="12" font-weight="600" fill="#222">Default</text>
+    <rect x="20" y="102" width="228" height="6" rx="3" fill="#d4d4da"/>
+    <circle cx="152" cy="105" r="11" fill="url(#monoOrb)" stroke="#fff" stroke-width="2.5"/>
+  </g>
+
+  <!-- Blue Theme -->
+  <g transform="translate(316,22)" filter="url(#cardShadow)">
+    <rect width="268" height="136" rx="18" fill="url(#card)" stroke="#dcdce2"/>
+    <text x="20" y="34" font-family="Manrope, system-ui, sans-serif" font-size="14" font-weight="800" fill="#1536c4">Blue Theme</text>
+    <rect x="20" y="50" width="94" height="32" rx="16" fill="url(#blueKey)"/>
+    <text x="67" y="71" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="12" font-weight="700" fill="#fff">Active</text>
+    <rect x="124" y="50" width="90" height="32" rx="16" fill="#f0f0f4" stroke="#d0d0d8"/>
+    <text x="169" y="71" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="12" font-weight="600" fill="#222">Default</text>
+    <rect x="20" y="102" width="228" height="6" rx="3" fill="#d4d4da"/>
+    <circle cx="176" cy="105" r="11" fill="url(#blueOrb)" stroke="#fff" stroke-width="2.5"/>
+  </g>
+
+  <!-- Orange Theme -->
+  <g transform="translate(608,22)" filter="url(#cardShadow)">
+    <rect width="268" height="136" rx="18" fill="url(#card)" stroke="#dcdce2"/>
+    <text x="20" y="34" font-family="Manrope, system-ui, sans-serif" font-size="14" font-weight="800" fill="#b8400a">Orange Theme</text>
+    <rect x="20" y="50" width="94" height="32" rx="16" fill="url(#orangeKey)"/>
+    <text x="67" y="71" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="12" font-weight="700" fill="#fff">Active</text>
+    <rect x="124" y="50" width="90" height="32" rx="16" fill="#f0f0f4" stroke="#d0d0d8"/>
+    <text x="169" y="71" text-anchor="middle" font-family="Manrope, system-ui, sans-serif" font-size="12" font-weight="600" fill="#222">Default</text>
+    <rect x="20" y="102" width="228" height="6" rx="3" fill="#d4d4da"/>
+    <circle cx="128" cy="105" r="11" fill="url(#orangeOrb)" stroke="#fff" stroke-width="2.5"/>
+  </g>
+</svg>
